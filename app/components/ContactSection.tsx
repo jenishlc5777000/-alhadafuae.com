@@ -10,7 +10,7 @@ export default function ContactSection() {
     e.preventDefault();
     const d = new FormData(e.currentTarget);
     setSent(true);
-    window.open(waLink(`Hello Al Hadaf, I am ${d.get("name")}. I would like to discuss a project.\nEmail: ${d.get("email")}\nPhone: ${d.get("phone")}\nDetails: ${d.get("message") || "Not provided"}`), "_blank", "noopener");
+    window.open(waLink(`Hello Al Hadaf, I am ${d.get("name")}. I would like to discuss a project.\nService: ${d.get("service") || "Not specified"}\nEmail: ${d.get("email")}\nPhone: ${d.get("phone")}\nDetails: ${d.get("message") || "Not provided"}`), "_blank", "noopener");
   }
 
   return (
@@ -31,6 +31,18 @@ export default function ContactSection() {
           <label>PHONE NUMBER<input name="phone" type="tel" required autoComplete="tel" placeholder="+971" /></label>
         </div>
         <label>WORK EMAIL<input name="email" type="email" required autoComplete="email" placeholder="you@company.com" /></label>
+        <label>SERVICE NEEDED
+          <select name="service" defaultValue="">
+            <option value="" disabled>Choose a service</option>
+            <option>Concrete Assessment</option>
+            <option>Concrete Repair</option>
+            <option>Concrete Strengthening</option>
+            <option>Waterproofing</option>
+            <option>Coring &amp; GPR Scanning</option>
+            <option>Epoxy Systems</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
         <label>PROJECT DETAILS<textarea name="message" rows={3} placeholder="What is happening at the site?" /></label>
         <button className="button primary" type="submit"><span>Send on WhatsApp</span> <Arrow /></button>
         {sent && <small className="sent" role="status">Your WhatsApp conversation is opening now.</small>}

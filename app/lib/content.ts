@@ -147,7 +147,7 @@ export const projects: Project[] = [
   {
     slug: "marine-quay-wall-restoration",
     title: "Marine quay wall restoration",
-    category: "Concrete repair",
+    category: "Marine",
     sector: "Marine & waterfront",
     excerpt: "Survey and repair of a concrete quay wall and fender piles exposed to tidal water, salt and marine growth.",
     challenge: "Constant wetting, salt and marine growth had left the quay wall and its fender piles weathered, with coating loss and surface damage along the splash zone and the quay edge.",
@@ -179,7 +179,7 @@ export const projects: Project[] = [
   {
     slug: "coring-and-gpr-scanning",
     title: "Coring & GPR scanning on site",
-    category: "Coring & GPR scanning",
+    category: "Coring & GPR",
     sector: "Commercial & industrial",
     excerpt: "Clean, accurate core drilling at height, with scan marks on the slab to avoid reinforcement and services.",
     challenge: "New openings were needed through slabs and walls in finished buildings, where hitting reinforcement or embedded services would mean damage, delay and cost.",
@@ -195,7 +195,7 @@ export const projects: Project[] = [
   {
     slug: "column-and-foundation-strengthening",
     title: "Column & foundation strengthening",
-    category: "Concrete strengthening",
+    category: "Strengthening",
     sector: "Building refurbishment",
     excerpt: "Existing columns exposed and prepared, with excavation around the footings for strengthening works.",
     challenge: "A refurbished building needed its existing columns and foundations to carry more, which meant exposing the structure and working carefully around it.",
@@ -211,7 +211,7 @@ export const projects: Project[] = [
   {
     slug: "warehouse-high-wall-works",
     title: "High-wall works in a logistics warehouse",
-    category: "Assessment",
+    category: "Repair",
     sector: "Logistics & warehousing",
     excerpt: "Inspection and works at height on a large warehouse wall, using scaffold towers and a scissor lift.",
     challenge: "The warehouse walls rise well beyond normal reach, and the floor below had to stay organised and safe while work went on above.",
@@ -227,7 +227,7 @@ export const projects: Project[] = [
   {
     slug: "interior-ceiling-works",
     title: "Interior ceiling works",
-    category: "Interiors",
+    category: "Epoxy",
     sector: "Commercial interiors",
     excerpt: "Metal-frame ceiling and moisture-resistant board installed ahead of final finishes.",
     challenge: "New rooms needed clean, level ceilings that could be closed up neatly around services, vents and detectors.",
@@ -243,7 +243,7 @@ export const projects: Project[] = [
   {
     slug: "paving-repair-and-installation",
     title: "Paving repair & installation",
-    category: "Paving & hardscape",
+    category: "Repair",
     sector: "Residential & industrial",
     excerpt: "Settled interlock paving reset along a building edge, plus new paving laid across an industrial yard.",
     challenge: "Paving along a building edge had sunk and broken up, and a large yard needed a proper hard surface laid over sand.",
@@ -259,7 +259,7 @@ export const projects: Project[] = [
   {
     slug: "roof-and-parapet-assessment",
     title: "Roof & parapet assessment",
-    category: "Assessment",
+    category: "Waterproofing",
     sector: "Commercial building",
     excerpt: "Condition review of a roof slab and parapet wall with peeling finishes and weathered surfaces.",
     challenge: "The parapet finish was peeling away and the roof was cluttered with old equipment and debris, hiding the true condition of the slab and its waterproofing.",
@@ -359,7 +359,7 @@ export const posts: Post[] = [
   {
     slug: "strengthening-explained",
     title: "Concrete enlargement and steel jacketing, explained",
-    category: "Strengthening",
+    category: "Waterproofing",
     date: "2026-05-09",
     readTime: "5 min read",
     excerpt: "How we add capacity to beams, slabs and columns, and when strengthening is the right choice.",
