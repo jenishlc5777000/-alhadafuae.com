@@ -83,7 +83,7 @@ export default function HowWeWork() {
               <button type="button" onClick={() => go(active - 1)} aria-label="Previous step">←</button>
               <span>{String(active + 1).padStart(2, "0")} / {String(steps.length).padStart(2, "0")}</span>
               <button type="button" onClick={() => go(active + 1)} aria-label="Next step">→</button>
-              <a className="under-link" href="#contact">Start step one <Arrow /></a>
+              <a className="under-link" href="/contact">Start step one <Arrow /></a>
             </div>
           </div>
           <figure className="hw-img">

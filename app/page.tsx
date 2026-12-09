@@ -29,7 +29,7 @@ export default function Home() {
           <p className="hero-promise">Investigate<i className="dot" aria-hidden="true">.</i> Repair<i className="dot" aria-hidden="true">.</i> Protect<i className="dot" aria-hidden="true">.</i></p>
           <p className="hero-summary">Specialist concrete restoration, structural strengthening, waterproofing, coring and GPR scanning services across <span className="is-accent">Dubai<i className="dot" aria-hidden="true">.</i></span></p>
           <div className="hero-buttons">
-            <a className="button primary" href="#contact" data-magnetic><span>Book a site inspection</span> <Arrow /></a>
+            <a className="button primary" href="/contact" data-magnetic><span>Book a site inspection</span> <Arrow /></a>
             <a className="play-link" href="#process"><b>↓</b><span>See how we work</span></a>
           </div>
         </div>
@@ -94,7 +94,7 @@ export default function Home() {
           <p className="kicker">DETAIL IS A DIFFERENCE</p>
           <h2 className="display">When the work is <em>right,</em> it becomes part of the building.</h2>
           <p>Our engineers and technicians pair practical knowledge with precise execution, whether we are investigating a slab, strengthening a structure, or keeping a property in good condition.</p>
-          <a className="button dark" href="#contact" data-magnetic><span>Discuss your project</span> <Arrow /></a>
+          <a className="button dark" href="/contact" data-magnetic><span>Discuss your project</span> <Arrow /></a>
         </div>
       </section>
 

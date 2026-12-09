@@ -8,7 +8,7 @@ import { site, waLink } from "../lib/content";
 const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/#services", label: "Capabilities" },
+  { href: "/capabilities", label: "Capabilities" },
   { href: "/projects", label: "Projects" },
   { href: "/blog", label: "Blog" },
 ];
@@ -58,7 +58,7 @@ export default function SiteHeader() {
           ))}
         </nav>
         <div className="header-actions">
-          <a className="header-cta" href="#contact" onClick={() => setOpen(false)}><span>Start a project</span><Arrow /></a>
+          <a className="header-cta" href="/contact" onClick={() => setOpen(false)}><span>Start a project</span><Arrow /></a>
           <button type="button" className="menu-toggle" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-panel" onClick={() => setOpen((o) => !o)}>
             <span /><span /><span />
           </button>

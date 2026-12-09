@@ -36,14 +36,95 @@ export const images = {
   dubai: "1512453979798-5ea266f8880c",
 };
 
-export const services = [
-  { n: "01", title: "Concrete Assessment", text: "Site-led review of cracks, corrosion, dampness and concrete condition to guide the right intervention.", image: "/projects/concrete-assessment.webp" },
-  { n: "02", title: "Concrete Repair", text: "Patch repairs, corrosion treatment, crack injection and resurfacing to restore profile and performance.", image: "/projects/concrete-repair.webp" },
-  { n: "03", title: "Concrete Strengthening", text: "Concrete enlargement and steel jacketing to increase member capacity and strengthen existing structures.", image: "/projects/strengthening.webp" },
-  { n: "04", title: "Epoxy Systems", text: "Seamless epoxy floors, screeds, anti-slip and chemical-resistant coatings for a resilient finish.", image: "/projects/epoxy-2.webp" },
-  { n: "05", title: "Coring & GPR Scanning", text: "Controlled core drilling and GPR scanning to understand what is inside before work begins.", image: "/projects/gpr-scanning.webp" },
-  { n: "06", title: "Waterproofing", text: "Membrane, liquid-applied PU and cementitious systems for wet areas, tanks, basements and exposed surfaces.", image: "/projects/waterproofing.webp" },
-] as const;
+export type Service = {
+  n: string;
+  slug: string;
+  title: string;
+  accent: string;
+  text: string;
+  image: string;
+  hero: string;
+  before: { label: string; image: string };
+  after: { label: string; image: string };
+  listA: { label: string; items: string[] };
+  listB: { label: string; items: string[] };
+  related: string[];
+};
+
+export const services: Service[] = [
+  {
+    n: "01", slug: "concrete-assessment",
+    title: "Concrete Assessment", accent: "Assessment",
+    text: "Site-led review of cracks, corrosion, dampness and concrete condition to guide the right intervention.",
+    image: "/projects/concrete-assessment.webp",
+    hero: "/projects/coring-2.webp",
+    before: { label: "SITE CONDITION", image: "/projects/slab-1.webp" },
+    after: { label: "ASSESSMENT SCAN", image: "/projects/coring-5.webp" },
+    listA: { label: "WHAT WE CHECK", items: ["Cracks and movement", "Rebar corrosion", "Dampness and leaks", "Concrete cover and strength", "Surface condition"] },
+    listB: { label: "HOW WE ASSESS", items: ["Site walk and visual survey", "Tap, measure and test", "Report with photos", "Repair plan, fixed price"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+  {
+    n: "02", slug: "concrete-repair",
+    title: "Concrete Repair", accent: "Repair",
+    text: "Patch repairs, corrosion treatment, crack injection and resurfacing to restore profile and performance.",
+    image: "/projects/concrete-repair.webp",
+    hero: "/projects/concrete-repair-hero.webp",
+    before: { label: "BEFORE", image: "/projects/slab-1.webp" },
+    after: { label: "AFTER", image: "/projects/slab-5.webp" },
+    listA: { label: "WHAT WE FIX", items: ["Spalling and delamination", "Rebar corrosion", "Cracks (injection)", "Voids and honeycombing", "Resurfacing"] },
+    listB: { label: "HOW WE REPAIR", items: ["Assess the cause", "Remove and treat", "Repair with the right system", "Protect the result"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+  {
+    n: "03", slug: "concrete-strengthening",
+    title: "Concrete Strengthening", accent: "Strengthening",
+    text: "Concrete enlargement and steel jacketing to increase member capacity and strengthen existing structures.",
+    image: "/projects/strengthening.webp",
+    hero: "/projects/strengthening-hero.webp",
+    before: { label: "EXISTING MEMBER", image: "/projects/strengthening-review.webp" },
+    after: { label: "STRENGTHENED", image: "/projects/strengthening.webp" },
+    listA: { label: "WHERE WE USE IT", items: ["Beams and slabs under load", "Columns needing capacity", "Change of use", "Added floors", "Damaged load-bearing members"] },
+    listB: { label: "HOW WE STRENGTHEN", items: ["Review the loads", "Design the strengthening", "Enlarge or steel-jacket", "Check and hand over"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+  {
+    n: "04", slug: "epoxy-systems",
+    title: "Epoxy Systems", accent: "Systems",
+    text: "Seamless epoxy floors, screeds, anti-slip and chemical-resistant coatings for a resilient finish.",
+    image: "/projects/epoxy-2.webp",
+    hero: "/projects/epoxy-hero.webp",
+    before: { label: "OLD FLOOR", image: "/projects/epoxy-1.webp" },
+    after: { label: "EPOXY FINISH", image: "/projects/epoxy-hero.webp" },
+    listA: { label: "WHERE WE USE IT", items: ["Warehouses and industrial floors", "Car parks and ramps", "Workshops and plant rooms", "Kitchens and wet areas", "Chemical-exposed areas"] },
+    listB: { label: "HOW WE INSTALL", items: ["Grind and prepare the slab", "Repair and prime", "Apply the epoxy system", "Cure, inspect, hand over"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+  {
+    n: "05", slug: "coring-and-gpr-scanning",
+    title: "Coring & GPR Scanning", accent: "Scanning",
+    text: "Controlled core drilling and GPR scanning to understand what is inside before work begins.",
+    image: "/projects/gpr-scanning.webp",
+    hero: "/projects/coring-5.webp",
+    before: { label: "SCAN MARKS", image: "/projects/gpr-device.webp" },
+    after: { label: "CLEAN CORE", image: "/projects/coring-2.webp" },
+    listA: { label: "WHAT WE DO", items: ["Locate rebar and services", "Core samples for testing", "Clean openings for pipes and ducts", "Scan marks on the slab", "Work at height"] },
+    listB: { label: "HOW WE WORK", items: ["Scan the slab", "Mark rebar and services", "Drill the core cleanly", "Report and mark-up"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+  {
+    n: "06", slug: "waterproofing",
+    title: "Waterproofing", accent: "",
+    text: "Membrane, liquid-applied PU and cementitious systems for wet areas, tanks, basements and exposed surfaces.",
+    image: "/projects/waterproofing.webp",
+    hero: "/projects/waterproofing-hero.webp",
+    before: { label: "LEAKING", image: "/projects/slab-1.webp" },
+    after: { label: "SEALED", image: "/projects/slab-5.webp" },
+    listA: { label: "WHERE WE USE IT", items: ["Wet areas", "Tanks", "Basements", "Roofs and exposed surfaces", "Slabs and podiums"] },
+    listB: { label: "HOW WE WATERPROOF", items: ["Find the leak path", "Prepare the surface", "Apply the right system", "Test and protect"] },
+    related: ["marine-quay-wall-restoration", "slab-patch-repair-waterproofing", "coring-and-gpr-scanning"],
+  },
+];
 
 export type Project = {
   slug: string;

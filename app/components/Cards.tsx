@@ -67,7 +67,7 @@ export function CtaBand({ title, text }: { title: React.ReactNode; text: string 
       </div>
       <div>
         <p>{text}</p>
-        <a className="button primary" href="#contact"><span>Request a site assessment</span> <Arrow /></a>
+        <a className="button primary" href="/contact"><span>Request a site assessment</span> <Arrow /></a>
       </div>
     </section>
   );

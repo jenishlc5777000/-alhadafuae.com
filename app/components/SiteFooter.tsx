@@ -16,7 +16,7 @@ export default function SiteFooter() {
             <Link href="/about">About us</Link>
             <Link href="/projects">Projects</Link>
             <Link href="/blog">Blog</Link>
-            <a href="#contact">Contact</a>
+            <a href="/contact">Contact</a>
           </div>
           <div>
             <span className="footer-label">CAPABILITIES</span>

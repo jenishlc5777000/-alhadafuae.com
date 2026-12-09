@@ -118,6 +118,15 @@ export default function AboutPage() {
         </ul>
       </section>
 
+      <section className="clients-band" data-reveal>
+        <p className="kicker"><i />CREDENTIALS &amp; CLIENTS / 05</p>
+        <div className="clients-grid">
+          {[1, 2, 3, 4, 5].map((i) => (
+            <div key={i} className="client-logo"><img src={`/clients/client-${i}.webp`} alt="Al Hadaf client" loading="lazy" /></div>
+          ))}
+        </div>
+      </section>
+
       <CtaBand title={<>Not sure what<br /><em>you are looking at?</em></>} text="Send us photos or arrange a visit. We will tell you honestly whether it needs attention, and what kind." />
 
       {/* <LocationSection index="05" /> — hidden until the new office location is confirmed */}
