@@ -319,11 +319,8 @@ a:hover > .arrow, button:hover > .arrow { transform: translate(3px, -3px) }
 .contact form { position: relative; display: grid; gap: 24px; align-content: start }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px }
 .contact label { font: 9px var(--mono); letter-spacing: .12em; color: #b9adaa }
-.contact input, .contact textarea, .contact select { display: block; width: 100%; border: 0; border-bottom: 1px solid rgba(255, 255, 255, .3); padding: 12px 0; color: #fff; background: linear-gradient(var(--red-bright), var(--red-bright)) left bottom / 0 1px no-repeat; outline: 0; font: 15px var(--sans); resize: none; border-radius: 0; transition: background-size .5s var(--ease); -webkit-appearance: none; appearance: none }
-.contact select { background-image: linear-gradient(var(--red-bright), var(--red-bright)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='none' stroke='%23fff' stroke-width='1.5' d='M1 1l4 4 4-4'/></svg>"); background-position: left bottom, right 4px center; background-size: 0 1px, 10px 6px; background-repeat: no-repeat, no-repeat; cursor: pointer }
-.contact select option { background: var(--night); color: #fff }
-.contact select:focus, .contact input:focus, .contact textarea:focus { background-size: 100% 1px }
-.contact select:focus { background-size: 100% 1px, 10px 6px }
+.contact input, .contact textarea { display: block; width: 100%; border: 0; border-bottom: 1px solid rgba(255, 255, 255, .3); padding: 12px 0; color: #fff; background: linear-gradient(var(--red-bright), var(--red-bright)) left bottom / 0 1px no-repeat; outline: 0; font: 15px var(--sans); resize: none; border-radius: 0; transition: background-size .5s var(--ease) }
+.contact input:focus, .contact textarea:focus { background-size: 100% 1px }
 .contact input::placeholder, .contact textarea::placeholder { color: #857a77 }
 .contact form .button { justify-self: start; margin-top: 8px }
 .sent { font-size: 11px; color: var(--red-bright) }
