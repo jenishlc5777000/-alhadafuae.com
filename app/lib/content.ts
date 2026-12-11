@@ -5,7 +5,7 @@ export const site = {
   phoneHref: "tel:+971582227430",
   whatsapp: "971582227430",
   email: "shine@hadafinteriors.com",
-  address: ["Office No. 12, 30th Floor", "Al Moosa Tower, opposite", "Emirates Tower, Dubai, UAE"],
+  address: ["Xpressmall Business Center LLC", "211, 2nd Floor, Arzoo Building", "(Sharjah Islamic Bank Building)", "Near Al Twar Center, Al Qusais 2, Dubai, UAE"],
 };
 
 export const waLink = (text?: string) => `https://wa.me/${site.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ""}`;

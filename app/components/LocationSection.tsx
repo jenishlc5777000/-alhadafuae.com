@@ -5,7 +5,7 @@ export default function LocationSection({ index }: { index: string }) {
   return (
     <section className="location" aria-labelledby="location-title">
       <div className="location-map">
-        <iframe title="Al Hadaf office location, Al Moosa Tower Dubai" src="https://www.google.com/maps?q=Al+Moosa+Tower,+Dubai,+United+Arab+Emirates&z=16&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+        <iframe title="Al Hadaf office location, Arzoo Building, Al Qusais 2, Dubai" src="https://www.google.com/maps?q=Arzoo+Building,+Al+Qusais+2,+Al+Twar+Center,+Dubai&z=16&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
         <div className="map-wash" />
         <div className="map-coordinates">25°12&apos;46.9&quot;N&nbsp;&nbsp; 55°16&apos;37.2&quot;E</div>
       </div>
@@ -17,7 +17,7 @@ export default function LocationSection({ index }: { index: string }) {
           <p>{site.address.map((l) => <span key={l}>{l}<br /></span>)}</p>
         </div>
         <div className="location-actions">
-          <a className="button primary" target="_blank" rel="noreferrer" href="https://www.google.com/maps/dir/?api=1&destination=Al+Moosa+Tower,+Dubai"><span>Get directions</span> <Arrow /></a>
+          <a className="button primary" target="_blank" rel="noreferrer" href="https://www.google.com/maps/dir/?api=1&destination=Arzoo+Building,+Al+Qusais+2,+Dubai"><span>Get directions</span> <Arrow /></a>
           <a className="text-link" href={waLink()} target="_blank" rel="noreferrer">Message us <Arrow /></a>
         </div>
       </div>

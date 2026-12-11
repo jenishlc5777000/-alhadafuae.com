@@ -32,7 +32,7 @@ const schema = {
   email: site.email,
   alternateName: "Al Hadaf Interiors & Concrete Restoration",
   description: "Concrete restoration in Dubai: coring and GPR scanning, assessment, repair, waterproofing, strengthening and epoxy systems.",
-  address: { "@type": "PostalAddress", streetAddress: "Office No 12, 30th Floor, Al Moosa Tower, Opposite Emirates Tower", addressLocality: "Dubai", addressCountry: "AE" },
+  address: { "@type": "PostalAddress", name: "Xpressmall Business Center LLC", streetAddress: "211, 2nd Floor, Arzoo Building (Sharjah Islamic Bank Building), Near Al Twar Center", addressLocality: "Al Qusais 2, Dubai", addressCountry: "AE" },
   areaServed: "Dubai",
 };
 
