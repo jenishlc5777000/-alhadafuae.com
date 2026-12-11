@@ -201,18 +201,18 @@ a:hover > .arrow, button:hover > .arrow { transform: translate(3px, -3px) }
 .service-grid { margin-top: 85px; border-top: 1px solid rgba(255, 255, 255, .26); display: grid; grid-template-columns: repeat(4, 1fr) }
 .service-card { min-height: 300px; padding: 19px 20px 22px; border-right: 1px solid rgba(255, 255, 255, .2); display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; isolation: isolate; transition: color .4s }
 /* Hover reveals a related project photo + a dark red gradient so title and body stay legible. */
-.service-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: var(--card-image, none), linear-gradient(180deg, rgba(10, 6, 5, .4), rgba(10, 6, 5, .78) 55%, rgba(10, 6, 5, .9)); background-size: cover, auto; background-position: center; background-blend-mode: multiply, normal; opacity: 0; transform: scale(1.05); transition: opacity .55s var(--ease), transform 1.1s var(--ease) }
-.service-card:hover::before { opacity: 1; transform: scale(1) }
-.service-card:hover h3 { color: #fff }
+.service-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: var(--card-image, none), linear-gradient(180deg, rgba(10, 6, 5, .45), rgba(10, 6, 5, .72) 55%, rgba(10, 6, 5, .88)); background-size: cover, auto; background-position: center; background-blend-mode: multiply, normal; opacity: 1; transform: scale(1); transition: opacity .55s var(--ease), transform 1.1s var(--ease) }
+.service-card:hover::before { transform: scale(1.04) }
+.service-card h3, .service-card .service-card-top { color: #fff }
 .service-card:hover .arrow { transform: rotate(45deg); color: var(--red-bright) }
-.service-card:hover .service-card-top { color: #fff }
 .service-card:first-child { border-left: 1px solid rgba(255, 255, 255, .2) }
 .service-card-top { display: flex; justify-content: space-between; font: 10px var(--mono); letter-spacing: .1em; transition: color .4s }
 .service-card h3 { font: 700 20px/1.15 var(--sans); margin: 0 0 12px; letter-spacing: -.01em; text-transform: uppercase; transition: color .4s }
 .service-card p { font-size: 12.5px; line-height: 1.6; margin: 0; color: #b4a8a4; transition: color .4s }
-.service-card:hover p { color: #ece3df }
+.service-card p { color: #ece3df }
 .card-line { height: 2px; width: 42px; background: var(--red); position: absolute; bottom: 0; left: 20px; transition: width .6s var(--ease), background .4s }
-.service-card:hover .card-line { width: calc(100% - 40px); background: var(--red-bright) }
+.service-card .card-line { width: calc(100% - 40px); background: var(--red-bright) }
+.service-card:hover .card-line { width: calc(100% - 20px) }
 
 /* ---------- Project cards ---------- */
 .work, .projects-index { padding: 135px var(--gutter) }
@@ -894,15 +894,11 @@ a:hover > .arrow, button:hover > .arrow { transform: translate(3px, -3px) }
 /* ==========================================================================
    Capabilities — responsive
    ========================================================================== */
-/* Touch screens: no sticky hover fill after a tap */
+/* Touch screens: no sticky hover-only state since the image is shown by default */
 @media (hover: none) {
-  /* Touch devices: no sticky image reveal after a tap */
-  .service-card:hover::before { opacity: 0; transform: scale(1.05) }
   .service-card:hover::after { opacity: 0 }
-  .service-card:hover h3, .service-card:hover .service-card-top { color: inherit }
-  .service-card:hover p { color: #b4a8a4 }
   .service-card:hover .arrow { transform: none; color: inherit }
-  .service-card:hover .card-line { width: 42px; background: var(--red) }
+  .service-card:hover .card-line { width: calc(100% - 40px) }
 }
 
 /* Tablet: tighter two-column cards */
