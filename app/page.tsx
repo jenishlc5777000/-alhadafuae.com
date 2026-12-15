@@ -44,9 +44,9 @@ export default function Home() {
 
       <Ticker items={["CORING & GPR SCANNING", "ASSESSMENT", "CONCRETE REPAIR", "WATERPROOFING", "CONCRETE STRENGTHENING", "EPOXY SYSTEMS"]} />
 
-      <WaySection />
+      <div id="about"><WaySection /></div>
 
-      <section className="capabilities" id="services">
+      <section className="capabilities" id="capabilities">
         <div className="cap-top" data-reveal>
           <div>
             <p className="kicker light">CAPABILITIES / 02</p>
@@ -72,7 +72,7 @@ export default function Home() {
         <div className="sm-row outline"><span>DUBAI ✦ SINCE 2015 ✦ 50+ PROJECTS ✦ DUBAI ✦ SINCE 2015 ✦ 50+ PROJECTS ✦</span></div>
       </div>
 
-      <section className="work">
+      <section className="work" id="projects">
         <div className="section-heading" data-reveal>
           <div>
             <p className="kicker">SELECTED WORK / 04</p>
