@@ -4,9 +4,14 @@ import { PostCard, ProjectCard, Ticker } from "./components/Cards";
 import HeroVideo from "./components/HeroVideo";
 import HowWeWork from "./components/HowWeWork";
 // import LocationSection from "./components/LocationSection"; // re-enable once the new office is confirmed
-import WaySection from "./components/WaySection";
 import { Words } from "./components/Words";
 import { posts, projects, services } from "./lib/content";
+
+const aboutMethod = [
+  { n: "01", title: "Investigate", text: "Coring, GPR scanning and assessment show the real cause first." },
+  { n: "02", title: "Repair", text: "The right system, applied by our own crew and checked at each stage." },
+  { n: "03", title: "Protect", text: "Waterproofing and epoxy for a durable, resilient finish." },
+];
 
 export default function Home() {
   return (
@@ -44,7 +49,39 @@ export default function Home() {
 
       <Ticker items={["CORING & GPR SCANNING", "ASSESSMENT", "CONCRETE REPAIR", "WATERPROOFING", "CONCRETE STRENGTHENING", "EPOXY SYSTEMS"]} />
 
-      <div id="about"><WaySection /></div>
+      <section className="home-about" id="about">
+        <div className="home-about-head" data-reveal>
+          <div>
+            <p className="kicker"><i />ABOUT / 01</p>
+            <h2 className="display">Engineers first.<br /><em>Always on site.</em></h2>
+          </div>
+          <div className="home-about-side">
+            <p>Al Hadaf has restored, strengthened and protected concrete across Dubai since 2015. One team takes every job from survey to handover.</p>
+            <Link className="under-link" href="/about">More about Al Hadaf <Arrow /></Link>
+          </div>
+        </div>
+
+        <div className="stat-row home-about-stats" data-reveal>
+          <div><strong><span data-count="200">200</span>+</strong><span>PROJECTS DELIVERED</span><i /></div>
+          <div><strong><span data-count="10">10</span>+</strong><span>YEARS ON SITE</span><i /></div>
+          <div><strong>24/7</strong><span>SUPPORT</span><i /></div>
+          <div><strong>2015</strong><span>ESTABLISHED</span><i /></div>
+        </div>
+
+        <div className="home-about-method">
+          <p className="kicker"><i />HOW WE THINK</p>
+          <h3 className="display">Investigate. Repair. <em>Protect.</em></h3>
+          <div className="service-grid" data-spotlight>
+            {aboutMethod.map((v) => (
+              <article className="service-card" key={v.n} data-reveal>
+                <div className="service-card-top"><span>{v.n}</span><Arrow /></div>
+                <div><h3>{v.title}</h3><p>{v.text}</p></div>
+                <div className="card-line" />
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       <section className="capabilities" id="capabilities">
         <div className="cap-top" data-reveal>
