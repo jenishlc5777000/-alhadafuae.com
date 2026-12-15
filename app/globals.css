@@ -1132,10 +1132,9 @@ a:hover > .arrow, button:hover > .arrow { transform: translate(3px, -3px) }
 .home-about-clients { margin-top: 90px }
 .home-about-clients .kicker { color: var(--red-bright); margin-bottom: 26px }
 .home-about-clients .kicker i { background: var(--red-bright) }
-.home-clients-grid .client-logo { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08) }
-.home-clients-grid .client-logo:hover { background: rgba(255, 255, 255, .08) }
-.home-clients-grid .client-logo img { filter: grayscale(1) brightness(1.4) opacity(.78) }
-.home-clients-grid .client-logo:hover img { filter: grayscale(0) opacity(1) }
+.home-clients-grid .client-logo { background: #fff; border: 1px solid rgba(255, 255, 255, .1); padding: 22px }
+.home-clients-grid .client-logo:hover { background: var(--stone) }
+.home-clients-grid .client-logo img { max-height: 54px; filter: none; opacity: 1 }
 .home-about-cta { margin-top: 90px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 8vw; align-items: end; border-top: 1px solid rgba(255, 255, 255, .18); padding-top: 60px }
 .home-about-cta .kicker { color: var(--red-bright); margin-bottom: 14px }
 .home-about-cta .kicker i { background: var(--red-bright) }
