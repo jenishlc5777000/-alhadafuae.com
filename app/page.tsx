@@ -69,7 +69,7 @@ export default function Home() {
         </div>
 
         <div className="home-about-method">
-          <p className="kicker"><i />HOW WE THINK</p>
+          <p className="kicker"><i />HOW WE THINK / 02</p>
           <h3 className="display">Investigate. Repair. <em>Protect.</em></h3>
           <div className="service-grid" data-spotlight>
             {aboutMethod.map((v) => (
@@ -79,6 +79,26 @@ export default function Home() {
                 <div className="card-line" />
               </article>
             ))}
+          </div>
+        </div>
+
+        <div className="home-about-clients" data-reveal>
+          <p className="kicker"><i />CREDENTIALS &amp; CLIENTS / 03</p>
+          <div className="clients-grid home-clients-grid">
+            {[1, 2, 3, 4, 5].map((i) => (
+              <div key={i} className="client-logo"><img src={`/clients/client-${i}.webp`} alt="Al Hadaf client" loading="lazy" /></div>
+            ))}
+          </div>
+        </div>
+
+        <div className="home-about-cta" data-reveal>
+          <div>
+            <p className="kicker"><i />NEXT STEP</p>
+            <h3 className="display">Have a concrete problem?<br /><em>Send photos on WhatsApp.</em></h3>
+          </div>
+          <div>
+            <p>Same-day reply from our engineers. We will tell you honestly whether it needs attention and what kind.</p>
+            <a className="button primary" href="/contact" data-magnetic><span>Start a project</span> <Arrow /></a>
           </div>
         </div>
       </section>
